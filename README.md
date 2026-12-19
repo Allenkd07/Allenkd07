@@ -10,7 +10,7 @@ I build backends, AI agents and the cloud infrastructure they run on, mostly in 
 
 ### Projects
 - **[autonomous-driving-perception-stack](https://github.com/Allenkd07/autonomous-driving-perception-stack)**: YOLO + ByteTrack, lane detection and MiDaS depth in CARLA via ROS2, optimized with ONNX/TensorRT.
-- **[vaani](https://github.com/Allenkd07/vaani)**: real-time multilingual speech-to-text that handles mid-sentence language switching, with searchable transcript history.
+- **[arabella](https://github.com/Allenkd07/arabella)**: real-time multilingual speech-to-text for Indian languages and code-switched speech, plus an open tool to compare speech engines (Gemini, Sarvam, Whisper) on your own recordings by error rate and cost.
 - **[vouch](https://github.com/Allenkd07/vouch)**: tailors a resume to each job using only claims your profile can back up; every rewrite is verified against its source facts.
 
 ### Stack
