@@ -15,9 +15,9 @@ I build backends, AI agents and the cloud infrastructure they run on, mostly in 
 - **[vouch](https://github.com/Allenkd07/vouch)**: tailors a resume to each job using only claims your profile can back up; every rewrite is verified against its source facts.
 
 ### Stack
-**Backend** Python · FastAPI · PostgreSQL · MongoDB · Kafka<br>
+**Backend** Python · FastAPI · Flask · Django · PostgreSQL · MongoDB · Kafka<br>
 **AI** Agno · MCP · LangChain · LLM orchestration<br>
 **Cloud** AWS · GCP · Pulumi · Docker · GitHub Actions<br>
-**Frontend** React · TypeScript
+**Frontend** React · TypeScript · Next.js
 
-[karthikdileep.in](https://karthikdileep.in) · [LinkedIn](https://linkedin.com/in/iamkarthikdileep) · [Email](mailto:kumardileep1969@gmail.com)
+[karthikdileep.in](https://karthikdileep.in) · [LinkedIn](https://linkedin.com/in/iamkarthikdileep) · [Email](mailto:karthik@karthikdileep.in)
